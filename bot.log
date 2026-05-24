@@ -1,0 +1,861 @@
+2026-05-23 23:33:21,008 - telegram_bot - INFO - Initializing bot...
+2026-05-23 23:33:21,057 - database.db - INFO - Database initialized successfully.
+2026-05-23 23:33:21,064 - telegram_bot - INFO - Background queue worker started.
+2026-05-23 23:33:21,065 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-23 23:33:21,408 - telegram_bot - INFO - Bot is polling...
+2026-05-23 23:34:02,667 - asyncio - ERROR - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x000001BDFBFE3B60>
+2026-05-23 23:36:33,953 - telegram_bot - INFO - Initializing bot...
+2026-05-23 23:36:33,956 - database.db - INFO - Database initialized successfully.
+2026-05-23 23:36:33,962 - telegram_bot - INFO - Background queue worker started.
+2026-05-23 23:36:33,965 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-23 23:36:34,349 - telegram_bot - INFO - Bot is polling...
+2026-05-23 23:36:40,304 - aiogram.dispatcher - INFO - Start polling
+2026-05-23 23:36:41,572 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-23 23:37:33,718 - aiogram.event - INFO - Update id=446183351 is handled. Duration 1339 ms by bot id=8863360074
+2026-05-23 23:37:53,640 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-23 23:37:53,640 - aiogram.event - INFO - Update id=446183352 is handled. Duration 444 ms by bot id=8863360074
+2026-05-23 23:37:53,640 - telegram_bot - INFO - Processing task from queue...
+2026-05-23 23:37:54,128 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5Gcs8n/
+2026-05-23 23:38:13,859 - telegram_bot - ERROR - Download failed: [0;31mERROR:[0m [vm.tiktok] ZSx5Gcs8n: Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+2026-05-23 23:38:14,354 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-23 23:44:06,033 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] The network connection was aborted by the local system
+2026-05-23 23:44:06,050 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-23 23:44:07,070 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The network location cannot be reached. For information about network troubleshooting, see Windows Help]
+2026-05-23 23:44:07,070 - aiogram.dispatcher - WARNING - Sleep for 1.235435 seconds and try again... (tryings = 1, bot id = 8863360074)
+2026-05-23 23:44:08,310 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The network location cannot be reached. For information about network troubleshooting, see Windows Help]
+2026-05-23 23:44:08,311 - aiogram.dispatcher - WARNING - Sleep for 1.606126 seconds and try again... (tryings = 2, bot id = 8863360074)
+2026-05-23 23:44:09,922 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The network location cannot be reached. For information about network troubleshooting, see Windows Help]
+2026-05-23 23:44:09,922 - aiogram.dispatcher - WARNING - Sleep for 2.135909 seconds and try again... (tryings = 3, bot id = 8863360074)
+2026-05-23 23:44:12,070 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The network location cannot be reached. For information about network troubleshooting, see Windows Help]
+2026-05-23 23:44:12,071 - aiogram.dispatcher - WARNING - Sleep for 2.723233 seconds and try again... (tryings = 4, bot id = 8863360074)
+2026-05-23 23:44:14,807 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The network location cannot be reached. For information about network troubleshooting, see Windows Help]
+2026-05-23 23:44:14,808 - aiogram.dispatcher - WARNING - Sleep for 3.506104 seconds and try again... (tryings = 5, bot id = 8863360074)
+2026-05-23 23:44:18,321 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The network location cannot be reached. For information about network troubleshooting, see Windows Help]
+2026-05-23 23:44:18,321 - aiogram.dispatcher - WARNING - Sleep for 4.480208 seconds and try again... (tryings = 6, bot id = 8863360074)
+2026-05-23 23:44:43,872 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:44:43,873 - aiogram.dispatcher - WARNING - Sleep for 5.094706 seconds and try again... (tryings = 7, bot id = 8863360074)
+2026-05-23 23:45:10,011 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:45:10,011 - aiogram.dispatcher - WARNING - Sleep for 5.125414 seconds and try again... (tryings = 8, bot id = 8863360074)
+2026-05-23 23:45:36,194 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:45:36,195 - aiogram.dispatcher - WARNING - Sleep for 4.875263 seconds and try again... (tryings = 9, bot id = 8863360074)
+2026-05-23 23:46:02,093 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:46:02,094 - aiogram.dispatcher - WARNING - Sleep for 5.087556 seconds and try again... (tryings = 10, bot id = 8863360074)
+2026-05-23 23:46:28,230 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:46:28,231 - aiogram.dispatcher - WARNING - Sleep for 4.924181 seconds and try again... (tryings = 11, bot id = 8863360074)
+2026-05-23 23:46:54,187 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:46:54,187 - aiogram.dispatcher - WARNING - Sleep for 5.179650 seconds and try again... (tryings = 12, bot id = 8863360074)
+2026-05-23 23:47:20,421 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:47:20,422 - aiogram.dispatcher - WARNING - Sleep for 5.080788 seconds and try again... (tryings = 13, bot id = 8863360074)
+2026-05-23 23:47:46,536 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:47:46,537 - aiogram.dispatcher - WARNING - Sleep for 4.906416 seconds and try again... (tryings = 14, bot id = 8863360074)
+2026-05-23 23:48:12,506 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:48:12,507 - aiogram.dispatcher - WARNING - Sleep for 4.933639 seconds and try again... (tryings = 15, bot id = 8863360074)
+2026-05-23 23:48:38,502 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:48:38,502 - aiogram.dispatcher - WARNING - Sleep for 5.053196 seconds and try again... (tryings = 16, bot id = 8863360074)
+2026-05-23 23:49:04,604 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:49:04,605 - aiogram.dispatcher - WARNING - Sleep for 4.934971 seconds and try again... (tryings = 17, bot id = 8863360074)
+2026-05-23 23:49:30,591 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-23 23:49:30,591 - aiogram.dispatcher - WARNING - Sleep for 4.826990 seconds and try again... (tryings = 18, bot id = 8863360074)
+2026-05-23 23:50:08,521 - telegram_bot - INFO - Initializing bot...
+2026-05-23 23:50:08,530 - database.db - INFO - Database initialized successfully.
+2026-05-23 23:50:08,544 - telegram_bot - INFO - Background queue worker started.
+2026-05-23 23:50:08,545 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-23 23:50:09,308 - telegram_bot - INFO - Bot is polling...
+2026-05-23 23:50:09,622 - asyncio - ERROR - Unclosed client session
+client_session: <aiohttp.client.ClientSession object at 0x0000026FD38FFB60>
+2026-05-23 23:53:09,951 - telegram_bot - INFO - Initializing bot...
+2026-05-23 23:53:09,954 - database.db - INFO - Database initialized successfully.
+2026-05-23 23:53:09,960 - telegram_bot - INFO - Background queue worker started.
+2026-05-23 23:53:09,961 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-23 23:53:10,337 - telegram_bot - INFO - Bot is polling...
+2026-05-23 23:53:11,657 - aiogram.dispatcher - INFO - Start polling
+2026-05-23 23:53:12,019 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-23 23:53:25,498 - aiogram.event - INFO - Update id=446183355 is handled. Duration 1151 ms by bot id=8863360074
+2026-05-23 23:53:32,785 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-23 23:53:32,785 - aiogram.event - INFO - Update id=446183356 is handled. Duration 385 ms by bot id=8863360074
+2026-05-23 23:53:32,786 - telegram_bot - INFO - Processing task from queue...
+2026-05-23 23:53:33,222 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5Gcs8n/
+2026-05-23 23:53:56,941 - telegram_bot - INFO - Download complete: downloads\Napaki Me Biwi se Relation banana _ Mufti Tariq Masood _  #fyp #quran..._7640969697743211798.mp4
+2026-05-23 23:53:59,887 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-23 23:53:59,889 - openai._base_client - INFO - Retrying request to /chat/completions in 0.495872 seconds
+2026-05-23 23:54:01,006 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-23 23:54:01,007 - openai._base_client - INFO - Retrying request to /chat/completions in 0.928527 seconds
+2026-05-23 23:54:03,822 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-23 23:54:03,825 - telegram_bot - ERROR - OpenAI API Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-05-23 23:54:13,722 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-23 23:55:43,600 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-23 23:55:43,600 - aiogram.event - INFO - Update id=446183357 is handled. Duration 489 ms by bot id=8863360074
+2026-05-23 23:55:43,601 - telegram_bot - INFO - Processing task from queue...
+2026-05-23 23:55:44,029 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYnwxhgKSqs/?igsh=MWk2azg4aGM1anlqYg==
+2026-05-23 23:55:49,193 - telegram_bot - ERROR - Download failed: [0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+2026-05-23 23:55:49,607 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-23 23:59:40,945 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-23 23:59:40,947 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-23 23:59:40,947 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-23 23:59:41,206 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-23 23:59:41,208 - telegram_bot - INFO - Bot stopped!
+2026-05-23 23:59:49,549 - telegram_bot - INFO - Initializing bot...
+2026-05-23 23:59:49,552 - database.db - INFO - Database initialized successfully.
+2026-05-23 23:59:49,559 - telegram_bot - INFO - Background queue worker started.
+2026-05-23 23:59:49,560 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-23 23:59:50,098 - telegram_bot - INFO - Bot is polling...
+2026-05-23 23:59:51,565 - aiogram.dispatcher - INFO - Start polling
+2026-05-23 23:59:51,938 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:00:25,360 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:00:25,360 - aiogram.event - INFO - Update id=446183358 is handled. Duration 1213 ms by bot id=8863360074
+2026-05-24 00:00:25,361 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:00:25,849 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYnwxhgKSqs/?igsh=MWk2azg4aGM1anlqYg==
+2026-05-24 00:00:31,012 - telegram_bot - ERROR - Download failed: [0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+2026-05-24 00:00:31,458 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:02:46,076 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 00:02:46,077 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 00:02:46,077 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 00:02:46,333 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:02:46,335 - telegram_bot - INFO - Bot stopped!
+2026-05-24 00:02:54,352 - telegram_bot - INFO - Initializing bot...
+2026-05-24 00:02:54,361 - database.db - INFO - Database initialized successfully.
+2026-05-24 00:02:54,371 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 00:02:54,372 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-24 00:02:54,760 - telegram_bot - INFO - Bot is polling...
+2026-05-24 00:02:58,329 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 00:02:58,713 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:03:22,314 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:03:22,315 - aiogram.event - INFO - Update id=446183359 is handled. Duration 2197 ms by bot id=8863360074
+2026-05-24 00:03:22,315 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:03:22,817 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYnwxhgKSqs/?igsh=MWk2azg4aGM1anlqYg==
+2026-05-24 00:03:28,062 - telegram_bot - ERROR - Download failed: [0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+2026-05-24 00:03:28,496 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:03:38,347 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:03:38,347 - aiogram.event - INFO - Update id=446183360 is handled. Duration 418 ms by bot id=8863360074
+2026-05-24 00:03:38,347 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:03:38,776 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5Gcs8n/
+2026-05-24 00:03:49,248 - telegram_bot - INFO - Download complete: downloads\Napaki Me Biwi se Relation banana _ Mufti Tariq Masood _  #fyp #quran..._7640969697743211798.mp4
+2026-05-24 00:03:51,910 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-24 00:03:51,911 - openai._base_client - INFO - Retrying request to /chat/completions in 0.418788 seconds
+2026-05-24 00:03:53,597 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-24 00:03:53,598 - openai._base_client - INFO - Retrying request to /chat/completions in 0.814497 seconds
+2026-05-24 00:03:54,974 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-24 00:03:54,975 - telegram_bot - ERROR - OpenAI API Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-05-24 00:04:37,027 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:04:39,558 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:04:39,558 - aiogram.event - INFO - Update id=446183361 is handled. Duration 537 ms by bot id=8863360074
+2026-05-24 00:04:39,559 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:04:40,001 - telegram_bot - INFO - Starting download for https://youtube.com/shorts/P1OGawFuOWo?si=nIdHWb0iUf8Bf_9D
+2026-05-24 00:04:48,172 - telegram_bot - ERROR - Download failed: [0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+2026-05-24 00:04:48,582 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:07:01,197 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:07:01,198 - aiogram.event - INFO - Update id=446183362 is handled. Duration 476 ms by bot id=8863360074
+2026-05-24 00:07:01,199 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:07:01,725 - telegram_bot - INFO - Starting download for https://youtube.com/shorts/P1OGawFuOWo?si=nIdHWb0iUf8Bf_9D
+2026-05-24 00:07:13,659 - telegram_bot - ERROR - Download failed: [0;31mERROR:[0m You have requested merging of multiple formats but ffmpeg is not installed. Aborting due to --abort-on-error
+2026-05-24 00:07:14,146 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:10:38,785 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 00:10:38,787 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 00:10:38,788 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 00:10:39,050 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:10:39,053 - telegram_bot - INFO - Bot stopped!
+2026-05-24 00:22:29,296 - telegram_bot - INFO - Initializing bot...
+2026-05-24 00:22:29,299 - database.db - INFO - Database initialized successfully.
+2026-05-24 00:22:29,305 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 00:22:29,306 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-24 00:22:29,654 - telegram_bot - INFO - Bot is polling...
+2026-05-24 00:22:31,018 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 00:22:31,370 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:22:51,066 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:22:51,066 - aiogram.event - INFO - Update id=446183363 is handled. Duration 1215 ms by bot id=8863360074
+2026-05-24 00:22:51,066 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:22:51,580 - telegram_bot - INFO - Starting download for https://youtube.com/shorts/P1OGawFuOWo?si=nIdHWb0iUf8Bf_9D
+2026-05-24 00:24:22,049 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-24 00:24:22,050 - openai._base_client - INFO - Retrying request to /chat/completions in 0.482328 seconds
+2026-05-24 00:24:23,583 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-24 00:24:23,583 - openai._base_client - INFO - Retrying request to /chat/completions in 0.766564 seconds
+2026-05-24 00:24:25,088 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+2026-05-24 00:24:25,091 - telegram_bot - ERROR - OpenAI API Error: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+2026-05-24 00:25:15,273 - telegram_bot - ERROR - Failed to send video preview to Telegram: HTTP Client says - ClientOSError: [WinError 64] The specified network name is no longer available
+2026-05-24 00:25:15,283 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] The network connection was aborted by the local system
+2026-05-24 00:25:15,287 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 00:25:15,295 - telegram_bot - ERROR - Error executing queued task: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The network location cannot be reached. For information about network troubleshooting, see Windows Help]
+2026-05-24 00:25:15,298 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:27:15,342 - telegram_bot - INFO - Initializing bot...
+2026-05-24 00:27:15,345 - database.db - INFO - Database initialized successfully.
+2026-05-24 00:27:15,350 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 00:27:15,351 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-24 00:27:15,701 - telegram_bot - INFO - Bot is polling...
+2026-05-24 00:27:18,425 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 00:27:18,889 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:27:32,660 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:27:32,661 - aiogram.event - INFO - Update id=446183364 is handled. Duration 1443 ms by bot id=8863360074
+2026-05-24 00:27:32,661 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:27:33,241 - telegram_bot - INFO - Starting download for https://youtube.com/shorts/P1OGawFuOWo?si=nIdHWb0iUf8Bf_9D
+2026-05-24 00:27:45,550 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-24 00:27:45,551 - telegram_bot - ERROR - OpenAI API Error: Error code: 401 - {'error': {'message': 'Incorrect API key provided: gsk_rvR5********************************************J35X. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2026-05-24 00:28:46,777 - telegram_bot - ERROR - Failed to send video preview to Telegram: HTTP Client says - Request timeout error
+2026-05-24 00:28:48,272 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:29:55,211 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:29:55,212 - aiogram.event - INFO - Update id=446183365 is handled. Duration 516 ms by bot id=8863360074
+2026-05-24 00:29:55,212 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:29:55,725 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5Gcs8n/
+2026-05-24 00:30:06,809 - telegram_bot - INFO - Download complete: downloads\Napaki Me Biwi se Relation banana _ Mufti Tariq Masood _  #fyp #quran..._7640969697743211798.mp4
+2026-05-24 00:30:08,792 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-24 00:30:08,794 - telegram_bot - ERROR - OpenAI API Error: Error code: 401 - {'error': {'message': 'Incorrect API key provided: gsk_rvR5********************************************J35X. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2026-05-24 00:31:09,775 - telegram_bot - ERROR - Failed to send video preview to Telegram: HTTP Client says - Request timeout error
+2026-05-24 00:31:16,197 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:32:38,502 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:32:38,502 - aiogram.event - INFO - Update id=446183366 is handled. Duration 670 ms by bot id=8863360074
+2026-05-24 00:32:38,502 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:32:39,075 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYiv4XABSrF/?igsh=emwybmtzM2Jnanpr
+2026-05-24 00:34:21,174 - telegram_bot - INFO - Download complete: downloads\Video by xzy_vishu_DYiv4XABSrF.mp4
+2026-05-24 00:34:23,183 - httpx - INFO - HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 401 Unauthorized"
+2026-05-24 00:34:23,185 - telegram_bot - ERROR - OpenAI API Error: Error code: 401 - {'error': {'message': 'Incorrect API key provided: gsk_rvR5********************************************J35X. You can find your API key at https://platform.openai.com/account/api-keys.', 'type': 'invalid_request_error', 'param': None, 'code': 'invalid_api_key'}}
+2026-05-24 00:35:01,555 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 00:35:01,555 - telegram_bot - ERROR - Failed to send video preview to Telegram: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 00:35:01,556 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 00:35:01,556 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 00:35:01,813 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:35:01,814 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:35:01,966 - telegram_bot - INFO - Bot stopped!
+2026-05-24 00:35:31,924 - telegram_bot - INFO - Initializing bot...
+2026-05-24 00:35:31,926 - database.db - INFO - Database initialized successfully.
+2026-05-24 00:35:31,932 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 00:35:31,932 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-24 00:35:32,289 - telegram_bot - INFO - Bot is polling...
+2026-05-24 00:35:37,451 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 00:35:37,962 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:43:34,420 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 00:43:34,420 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 00:43:34,421 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 00:43:34,681 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:43:34,682 - telegram_bot - INFO - Bot stopped!
+2026-05-24 00:43:41,833 - telegram_bot - INFO - Initializing bot...
+2026-05-24 00:43:41,836 - database.db - INFO - Database initialized successfully.
+2026-05-24 00:43:41,841 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 00:43:41,842 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-24 00:43:42,193 - telegram_bot - INFO - Bot is polling...
+2026-05-24 00:43:44,731 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 00:43:45,231 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:44:00,356 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:44:00,356 - aiogram.event - INFO - Update id=446183367 is handled. Duration 2800 ms by bot id=8863360074
+2026-05-24 00:44:00,356 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:44:00,939 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYiv4XABSrF/?igsh=emwybmtzM2Jnanpr
+2026-05-24 00:44:12,229 - telegram_bot - INFO - Download complete: downloads\Video by xzy_vishu_DYiv4XABSrF.mp4
+2026-05-24 00:44:14,170 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-24 00:44:14,171 - telegram_bot - ERROR - OpenAI API Error: Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}
+2026-05-24 00:44:15,786 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:44:23,285 - aiogram.event - INFO - Update id=446183368 is handled. Duration 1904 ms by bot id=8863360074
+2026-05-24 00:44:43,977 - telegram_bot - INFO - Adding text watermark to downloads\Video by xzy_vishu_DYiv4XABSrF.mp4
+2026-05-24 00:44:43,982 - telegram_bot - ERROR - Watermark error: [WinError 2] The system cannot find the file specified
+2026-05-24 00:45:08,474 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:45:08,474 - aiogram.event - INFO - Update id=446183370 is handled. Duration 1673 ms by bot id=8863360074
+2026-05-24 00:45:08,474 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:45:09,017 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYiv4XABSrF/?igsh=emwybmtzM2Jnanpr
+2026-05-24 00:45:17,193 - telegram_bot - INFO - Download complete: downloads\Video by xzy_vishu_DYiv4XABSrF.mp4
+2026-05-24 00:45:18,768 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-24 00:45:18,769 - telegram_bot - ERROR - OpenAI API Error: Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}
+2026-05-24 00:45:20,498 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:45:26,054 - aiogram.event - INFO - Update id=446183371 is handled. Duration 1002 ms by bot id=8863360074
+2026-05-24 00:45:39,042 - telegram_bot - INFO - Adding text watermark to downloads\Video by xzy_vishu_DYiv4XABSrF.mp4
+2026-05-24 00:45:39,046 - telegram_bot - ERROR - Watermark error: [WinError 2] The system cannot find the file specified
+2026-05-24 00:45:44,782 - telegram_bot - ERROR - Failed to send video preview to Telegram: HTTP Client says - Request timeout error
+2026-05-24 00:45:46,211 - aiogram.event - INFO - Update id=446183369 is handled. Duration 62770 ms by bot id=8863360074
+2026-05-24 00:46:26,767 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 00:46:26,769 - telegram_bot - ERROR - Failed to send video preview to Telegram: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 00:46:26,769 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 00:46:26,770 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 00:46:27,028 - aiogram.event - INFO - Update id=446183372 is not handled. Duration 48613 ms by bot id=8863360074
+2026-05-24 00:46:27,029 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:46:27,031 - telegram_bot - INFO - Bot stopped!
+2026-05-24 00:48:06,131 - telegram_bot - INFO - Initializing bot...
+2026-05-24 00:48:06,134 - database.db - INFO - Database initialized successfully.
+2026-05-24 00:48:06,138 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 00:48:06,139 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-24 00:48:06,492 - telegram_bot - INFO - Bot is polling...
+2026-05-24 00:48:07,951 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 00:48:08,423 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:48:22,210 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:48:22,211 - aiogram.event - INFO - Update id=446183373 is handled. Duration 1518 ms by bot id=8863360074
+2026-05-24 00:48:22,211 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:48:22,818 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5Gcs8n/
+2026-05-24 00:48:32,570 - telegram_bot - INFO - Download complete: downloads\Napaki Me Biwi se Relation banana _ Mufti Tariq Masood _  #fyp #quran..._7640969697743211798.mp4
+2026-05-24 00:48:34,463 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-24 00:48:34,464 - telegram_bot - ERROR - OpenAI API Error: Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}
+2026-05-24 00:48:36,834 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:48:41,779 - aiogram.event - INFO - Update id=446183374 is handled. Duration 992 ms by bot id=8863360074
+2026-05-24 00:48:50,517 - telegram_bot - INFO - Adding text watermark to downloads\Napaki Me Biwi se Relation banana _ Mufti Tariq Masood _  #fyp #quran..._7640969697743211798.mp4
+2026-05-24 00:49:09,710 - aiogram.event - INFO - Update id=446183375 is handled. Duration 20491 ms by bot id=8863360074
+2026-05-24 00:53:00,387 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 00:53:00,388 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 00:53:00,388 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 00:53:00,650 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:53:00,651 - telegram_bot - INFO - Bot stopped!
+2026-05-24 00:53:07,963 - telegram_bot - INFO - Initializing bot...
+2026-05-24 00:53:07,967 - database.db - INFO - Database initialized successfully.
+2026-05-24 00:53:07,972 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 00:53:07,973 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-24 00:53:08,331 - telegram_bot - INFO - Bot is polling...
+2026-05-24 00:53:10,267 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 00:53:10,740 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 00:53:28,260 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:53:28,260 - aiogram.event - INFO - Update id=446183376 is handled. Duration 1459 ms by bot id=8863360074
+2026-05-24 00:53:28,261 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:53:28,804 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5vqwHb/
+2026-05-24 00:53:54,868 - telegram_bot - INFO - Download complete: downloads\#fyp _7640040908657888542.mp4
+2026-05-24 00:54:01,223 - openai._base_client - INFO - Retrying request to /chat/completions in 0.425660 seconds
+2026-05-24 00:54:05,140 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-24 00:54:05,142 - telegram_bot - ERROR - OpenAI API Error: Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}
+2026-05-24 00:54:06,750 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:54:13,315 - aiogram.event - INFO - Update id=446183377 is handled. Duration 1061 ms by bot id=8863360074
+2026-05-24 00:54:29,600 - telegram_bot - INFO - Adding text watermark to downloads\#fyp _7640040908657888542.mp4 at top
+2026-05-24 00:55:33,777 - telegram_bot - ERROR - Failed to send video preview to Telegram: HTTP Client says - Request timeout error
+2026-05-24 00:55:35,248 - aiogram.event - INFO - Update id=446183378 is handled. Duration 66954 ms by bot id=8863360074
+2026-05-24 00:56:01,503 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 00:56:01,503 - aiogram.event - INFO - Update id=446183379 is handled. Duration 536 ms by bot id=8863360074
+2026-05-24 00:56:01,503 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 00:56:02,089 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5vqwHb/
+2026-05-24 00:56:23,371 - telegram_bot - ERROR - Download failed: [0;31mERROR:[0m [vm.tiktok] ZSx5vqwHb: Unable to download webpage: _ssl.c:1011: The handshake operation timed out (caused by TransportError('_ssl.c:1011: The handshake operation timed out'))
+2026-05-24 00:56:23,939 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 00:58:07,090 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientOSError: [WinError 1236] The network connection was aborted by the local system
+2026-05-24 00:58:07,100 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 00:58:40,833 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-24 00:58:40,833 - aiogram.dispatcher - WARNING - Sleep for 1.171411 seconds and try again... (tryings = 1, bot id = 8863360074)
+2026-05-24 00:59:33,975 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-24 00:59:33,976 - aiogram.dispatcher - WARNING - Sleep for 1.443269 seconds and try again... (tryings = 2, bot id = 8863360074)
+2026-05-24 01:00:12,723 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-24 01:00:12,723 - aiogram.dispatcher - WARNING - Sleep for 1.998101 seconds and try again... (tryings = 3, bot id = 8863360074)
+2026-05-24 01:00:58,200 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-24 01:00:58,201 - aiogram.dispatcher - WARNING - Sleep for 2.542921 seconds and try again... (tryings = 4, bot id = 8863360074)
+2026-05-24 01:01:34,884 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ClientConnectorError: Cannot connect to host api.telegram.org:443 ssl:default [The semaphore timeout period has expired]
+2026-05-24 01:01:34,884 - aiogram.dispatcher - WARNING - Sleep for 3.309089 seconds and try again... (tryings = 5, bot id = 8863360074)
+2026-05-24 01:01:47,311 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 01:01:47,576 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 01:01:47,578 - telegram_bot - INFO - Bot stopped!
+2026-05-24 01:02:19,989 - telegram_bot - INFO - Initializing bot...
+2026-05-24 01:02:19,991 - database.db - INFO - Database initialized successfully.
+2026-05-24 01:02:19,998 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 01:02:19,998 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-24 01:02:20,353 - telegram_bot - INFO - Bot is polling...
+2026-05-24 01:02:25,731 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 01:02:26,161 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 01:02:41,946 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 01:02:41,947 - aiogram.event - INFO - Update id=446183380 is handled. Duration 1218 ms by bot id=8863360074
+2026-05-24 01:02:41,947 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 01:02:42,467 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-24 01:02:50,680 - telegram_bot - ERROR - Download failed: [0;31mERROR:[0m [vm.tiktok] ZSx5v3298: Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+2026-05-24 01:02:51,096 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 01:03:09,594 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 01:03:09,595 - aiogram.event - INFO - Update id=446183381 is handled. Duration 423 ms by bot id=8863360074
+2026-05-24 01:03:09,595 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 01:03:10,026 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYiv4XABSrF/?igsh=emwybmtzM2Jnanpr
+2026-05-24 01:03:17,481 - telegram_bot - INFO - Download complete: downloads\Video by xzy_vishu_DYiv4XABSrF.mp4
+2026-05-24 01:03:19,624 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-24 01:03:19,625 - telegram_bot - ERROR - OpenAI API Error: Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}
+2026-05-24 01:03:20,896 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 01:03:25,627 - aiogram.event - INFO - Update id=446183382 is handled. Duration 814 ms by bot id=8863360074
+2026-05-24 01:03:52,683 - telegram_bot - INFO - Adding text watermark to downloads\Video by xzy_vishu_DYiv4XABSrF.mp4 at top-left
+2026-05-24 01:04:57,780 - telegram_bot - ERROR - Failed to send video preview to Telegram: HTTP Client says - Request timeout error
+2026-05-24 01:04:59,406 - aiogram.event - INFO - Update id=446183383 is handled. Duration 67277 ms by bot id=8863360074
+2026-05-24 01:06:43,074 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 01:06:43,074 - aiogram.event - INFO - Update id=446183384 is handled. Duration 429 ms by bot id=8863360074
+2026-05-24 01:06:43,074 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 01:06:43,538 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-24 01:06:47,133 - telegram_bot - ERROR - Download failed: [0;31mERROR:[0m [vm.tiktok] ZSx5v3298: Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+2026-05-24 01:06:47,592 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 01:08:33,947 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 01:08:33,948 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 01:08:33,948 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 01:08:34,209 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 01:08:34,212 - telegram_bot - INFO - Bot stopped!
+2026-05-24 01:08:51,576 - telegram_bot - INFO - Initializing bot...
+2026-05-24 01:08:51,579 - database.db - INFO - Database initialized successfully.
+2026-05-24 01:08:51,584 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 01:08:51,585 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-24 01:08:51,937 - telegram_bot - INFO - Bot is polling...
+2026-05-24 01:08:53,379 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 01:08:53,755 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 01:09:26,427 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 01:09:26,427 - aiogram.event - INFO - Update id=446183385 is handled. Duration 2076 ms by bot id=8863360074
+2026-05-24 01:09:26,428 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 01:09:27,892 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5ckgX9/
+2026-05-24 01:09:27,913 - telegram_bot - ERROR - Download failed: 
+2026-05-24 01:09:28,349 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 01:09:44,480 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 01:09:44,481 - aiogram.event - INFO - Update id=446183386 is handled. Duration 417 ms by bot id=8863360074
+2026-05-24 01:09:44,481 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 01:09:44,902 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-24 01:09:44,903 - telegram_bot - ERROR - Download failed: 
+2026-05-24 01:09:45,317 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 01:10:06,783 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 01:10:06,784 - aiogram.event - INFO - Update id=446183387 is handled. Duration 440 ms by bot id=8863360074
+2026-05-24 01:10:06,784 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 01:10:07,204 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYiv4XABSrF/?igsh=emwybmtzM2Jnanpr
+2026-05-24 01:10:07,210 - telegram_bot - ERROR - Download failed: 
+2026-05-24 01:10:07,633 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 01:12:53,366 - telegram_bot - INFO - Starting download for https://www.youtube.com/watch?v=dQw4w9WgXcQ
+2026-05-24 01:14:26,743 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 01:14:26,747 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 01:14:26,747 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 01:14:27,001 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 01:14:27,005 - telegram_bot - INFO - Bot stopped!
+2026-05-24 01:14:35,791 - telegram_bot - INFO - Initializing bot...
+2026-05-24 01:14:35,794 - database.db - INFO - Database initialized successfully.
+2026-05-24 01:14:35,801 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 01:14:35,802 - telegram_bot - INFO - Keep-alive web server started on port 8080
+2026-05-24 01:14:36,150 - telegram_bot - INFO - Bot is polling...
+2026-05-24 01:14:37,723 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 01:14:38,099 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 01:14:50,834 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 01:14:50,835 - aiogram.event - INFO - Update id=446183388 is handled. Duration 1197 ms by bot id=8863360074
+2026-05-24 01:14:50,835 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 01:14:51,278 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-24 01:14:55,125 - telegram_bot - ERROR - Download failed: [0;31mERROR:[0m [vm.tiktok] ZSx5v3298: Unable to download webpage: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>)
+2026-05-24 01:14:55,559 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 01:15:08,321 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 01:15:08,321 - aiogram.event - INFO - Update id=446183389 is handled. Duration 1363 ms by bot id=8863360074
+2026-05-24 01:15:08,322 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 01:15:08,773 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYiv4XABSrF/?igsh=emwybmtzM2Jnanpr
+2026-05-24 01:15:39,564 - telegram_bot - INFO - Download complete: downloads\Video by xzy_vishu_DYiv4XABSrF.mp4
+2026-05-24 01:15:43,081 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 403 Forbidden"
+2026-05-24 01:15:43,083 - telegram_bot - ERROR - OpenAI API Error: Error code: 403 - {'error': {'message': 'Access denied. Please check your network settings.'}}
+2026-05-24 01:15:45,576 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 01:16:57,777 - telegram_bot - ERROR - Failed to send video preview to Telegram: HTTP Client says - Request timeout error
+2026-05-24 01:16:59,417 - aiogram.event - INFO - Update id=446183390 is not handled. Duration 62934 ms by bot id=8863360074
+2026-05-24 01:16:59,418 - aiogram.event - ERROR - Cause exception while process update id=446183390 by bot id=8863360074
+TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 193, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 185, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\insta fb auto bot\handlers\process_url.py", line 199, in wm_skip
+    await callback.answer()
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\methods\base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\bot.py", line 504, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-05-24 23:38:27,049 - telegram_bot - INFO - Starting bot...
+2026-05-24 23:38:27,073 - database.db - INFO - Database initialized successfully.
+2026-05-24 23:38:27,422 - telegram_bot - INFO - Bot is polling...
+2026-05-24 23:38:29,423 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 23:38:29,846 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 23:39:46,335 - aiogram.event - INFO - Update id=446183391 is not handled. Duration 4 ms by bot id=8863360074
+2026-05-24 23:39:54,081 - aiogram.event - INFO - Update id=446183392 is handled. Duration 2199 ms by bot id=8863360074
+2026-05-24 23:39:58,032 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 23:39:58,033 - aiogram.event - INFO - Update id=446183393 is handled. Duration 589 ms by bot id=8863360074
+2026-05-24 23:40:52,133 - telegram_bot - INFO - Task added to queue. Current queue size: 2
+2026-05-24 23:40:52,134 - aiogram.event - INFO - Update id=446183394 is handled. Duration 520 ms by bot id=8863360074
+2026-05-24 23:44:42,455 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 23:44:42,456 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 23:44:42,456 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 23:44:42,715 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 23:44:53,281 - telegram_bot - INFO - Starting bot...
+2026-05-24 23:44:53,281 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 23:44:53,284 - database.db - INFO - Database initialized successfully.
+2026-05-24 23:44:53,632 - telegram_bot - INFO - Bot is polling...
+2026-05-24 23:44:55,216 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 23:44:55,660 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 23:45:20,221 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 23:45:20,222 - aiogram.event - INFO - Update id=446183395 is handled. Duration 2298 ms by bot id=8863360074
+2026-05-24 23:45:20,222 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 23:45:20,888 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYFSeCwI4bb/?igsh=ajFjcjNybXloeGwy
+2026-05-24 23:45:49,991 - telegram_bot - INFO - Download complete: downloads\Video by nitroaryan_DYFSeCwI4bb.mp4
+2026-05-24 23:45:52,817 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+2026-05-24 23:45:52,824 - telegram_bot - ERROR - OpenAI API Error: Error code: 400 - {'error': {'message': 'The model `llama3-8b-8192` has been decommissioned and is no longer supported. Please refer to https://console.groq.com/docs/deprecations for a recommendation on which model to use instead.', 'type': 'invalid_request_error', 'code': 'model_decommissioned'}}
+2026-05-24 23:45:54,258 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 23:47:28,235 - telegram_bot - ERROR - Failed to send video preview to Telegram: HTTP Client says - Request timeout error
+2026-05-24 23:47:39,969 - aiogram.event - INFO - Update id=446183396 is not handled. Duration 72992 ms by bot id=8863360074
+2026-05-24 23:53:47,069 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 23:53:47,070 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 23:53:47,071 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 23:53:47,331 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 23:54:02,883 - telegram_bot - INFO - Starting bot...
+2026-05-24 23:54:02,883 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 23:54:02,886 - database.db - INFO - Database initialized successfully.
+2026-05-24 23:54:03,279 - telegram_bot - INFO - Bot is polling...
+2026-05-24 23:54:07,901 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 23:54:08,407 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 23:54:54,529 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-24 23:54:54,529 - aiogram.event - INFO - Update id=446183397 is handled. Duration 4419 ms by bot id=8863360074
+2026-05-24 23:54:54,529 - telegram_bot - INFO - Processing task from queue...
+2026-05-24 23:54:54,992 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYFSeCwI4bb/?igsh=ajFjcjNybXloeGwy
+2026-05-24 23:55:01,655 - telegram_bot - INFO - Download complete: downloads\Video by nitroaryan_DYFSeCwI4bb.mp4
+2026-05-24 23:55:04,217 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-24 23:55:21,983 - aiogram.event - INFO - Update id=446183398 is handled. Duration 1471 ms by bot id=8863360074
+2026-05-24 23:55:41,535 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-24 23:55:54,476 - aiogram.event - INFO - Update id=446183399 is not handled. Duration 2 ms by bot id=8863360074
+2026-05-24 23:55:59,864 - aiogram.event - INFO - Update id=446183400 is handled. Duration 1439 ms by bot id=8863360074
+2026-05-24 23:59:28,146 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-24 23:59:28,150 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-24 23:59:28,151 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-24 23:59:28,414 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-24 23:59:36,554 - telegram_bot - INFO - Starting bot...
+2026-05-24 23:59:36,554 - telegram_bot - INFO - Background queue worker started.
+2026-05-24 23:59:36,557 - database.db - INFO - Database initialized successfully.
+2026-05-24 23:59:36,571 - telegram_bot - INFO - Synced Facebook Page from .env to database.
+2026-05-24 23:59:36,917 - telegram_bot - INFO - Bot is polling...
+2026-05-24 23:59:39,909 - aiogram.dispatcher - INFO - Start polling
+2026-05-24 23:59:40,338 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:00:56,111 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:00:56,112 - aiogram.event - INFO - Update id=446183401 is handled. Duration 7017 ms by bot id=8863360074
+2026-05-25 00:00:56,112 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:00:56,612 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYFSeCwI4bb/?igsh=ajFjcjNybXloeGwy
+2026-05-25 00:01:22,710 - telegram_bot - INFO - Download complete: downloads\Video by nitroaryan_DYFSeCwI4bb.mp4
+2026-05-25 00:01:26,053 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:01:51,096 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:02:03,795 - telegram_bot - INFO - Uploading downloads\Video by nitroaryan_DYFSeCwI4bb.mp4 to Facebook Page 645069925352940...
+2026-05-25 00:02:17,791 - telegram_bot - INFO - Successfully uploaded to Facebook: 1467550651184649
+2026-05-25 00:02:20,450 - aiogram.event - INFO - Update id=446183402 is not handled. Duration 17189 ms by bot id=8863360074
+2026-05-25 00:02:20,450 - aiogram.event - ERROR - Cause exception while process update id=446183402 by bot id=8863360074
+TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+Traceback (most recent call last):
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 320, in _process_update
+    response = await self.feed_update(bot, update, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 164, in feed_update
+    response = await self.update.wrap_outer_middleware(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<7 lines>...
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\middlewares\error.py", line 27, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\middlewares\user_context.py", line 58, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\fsm\middleware.py", line 43, in __call__
+    return await handler(event, data)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 283, in _listen_update
+    return await self.propagate_event(update_type=update_type, event=event, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 193, in _propagate_event
+    response = await router.propagate_event(update_type=update_type, event=event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 165, in propagate_event
+    return await observer.wrap_outer_middleware(_wrapped, event=event, data=kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 157, in _wrapped
+    return await self._propagate_event(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<4 lines>...
+    )
+    ^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\router.py", line 185, in _propagate_event
+    response = await observer.trigger(event, **kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\telegram.py", line 126, in trigger
+    return await wrapped_inner(event, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\dispatcher\event\handler.py", line 71, in call
+    return await wrapped()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\HP\Desktop\insta fb auto bot\handlers\process_url.py", line 232, in handle_fb_upload
+    await callback.answer()
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\methods\base.py", line 82, in emit
+    return await bot(self)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\bot.py", line 504, in __call__
+    return await self.session(self, method, timeout=request_timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\base.py", line 259, in __call__
+    return cast(TelegramType, await middleware(bot, method))
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\aiohttp.py", line 177, in make_request
+    response = self.check_response(
+        bot=bot,
+    ...<2 lines>...
+        content=raw_result,
+    )
+  File "C:\Users\HP\AppData\Local\Programs\Python\Python313\Lib\site-packages\aiogram\client\session\base.py", line 121, in check_response
+    raise TelegramBadRequest(method=method, message=description)
+aiogram.exceptions.TelegramBadRequest: Telegram server says - Bad Request: query is too old and response timeout expired or query ID is invalid
+2026-05-25 00:06:58,050 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-25 00:06:58,053 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-25 00:06:58,053 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-25 00:06:58,314 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:07:05,290 - telegram_bot - INFO - Starting bot...
+2026-05-25 00:07:05,291 - telegram_bot - INFO - Background queue worker started.
+2026-05-25 00:07:05,293 - database.db - INFO - Database initialized successfully.
+2026-05-25 00:07:05,303 - telegram_bot - INFO - Synced Facebook Page from .env to database.
+2026-05-25 00:07:05,647 - telegram_bot - INFO - Bot is polling...
+2026-05-25 00:07:07,285 - aiogram.dispatcher - INFO - Start polling
+2026-05-25 00:07:07,720 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:07:36,810 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:07:36,810 - aiogram.event - INFO - Update id=446183403 is handled. Duration 3243 ms by bot id=8863360074
+2026-05-25 00:07:36,810 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:07:37,311 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:07:37,312 - telegram_bot - INFO - Resolving TikTok shortlink: https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:07:41,396 - telegram_bot - INFO - Resolved to: https://www.tiktok.com/@feroz_x_ab/video/7642706523424115988?_r=1&_t=ZS-96bqQYxSMdw
+2026-05-25 00:07:58,597 - telegram_bot - INFO - Download complete: downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4
+2026-05-25 00:08:05,729 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:08:06,625 - telegram_bot - ERROR - Failed to send video preview to Telegram: cannot access local variable 'msg_obj' where it is not associated with a value
+2026-05-25 00:08:07,068 - telegram_bot - ERROR - Failed to prepare watermark prompt: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 120
+2026-05-25 00:08:07,481 - telegram_bot - ERROR - Error executing queued task: Telegram server says - Bad Request: can't parse entities: Can't find end of the entity starting at byte offset 132
+2026-05-25 00:08:07,481 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:11:06,083 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-25 00:11:06,084 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-25 00:11:06,084 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-25 00:11:06,348 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:11:13,453 - telegram_bot - INFO - Starting bot...
+2026-05-25 00:11:13,454 - telegram_bot - INFO - Background queue worker started.
+2026-05-25 00:11:13,456 - database.db - INFO - Database initialized successfully.
+2026-05-25 00:11:13,467 - telegram_bot - INFO - Synced Facebook Page from .env to database.
+2026-05-25 00:11:13,812 - telegram_bot - INFO - Bot is polling...
+2026-05-25 00:11:16,349 - aiogram.dispatcher - INFO - Start polling
+2026-05-25 00:11:16,738 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:11:34,375 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:11:34,376 - aiogram.event - INFO - Update id=446183404 is handled. Duration 2216 ms by bot id=8863360074
+2026-05-25 00:11:34,376 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:11:34,858 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:11:34,858 - telegram_bot - INFO - Resolving TikTok shortlink: https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:11:36,807 - telegram_bot - INFO - Resolved to: https://www.tiktok.com/@feroz_x_ab/video/7642706523424115988?_r=1&_t=ZS-96bqQYxSMdw
+2026-05-25 00:11:41,440 - telegram_bot - INFO - Download complete: downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4
+2026-05-25 00:11:43,617 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:11:48,574 - telegram_bot - INFO - Uploading downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4 to Facebook Page 645069925352940...
+2026-05-25 00:12:02,891 - telegram_bot - INFO - Successfully uploaded to Facebook: 867106109069379
+2026-05-25 00:12:03,376 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:15:47,023 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-25 00:15:47,026 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-25 00:15:47,027 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-25 00:15:47,279 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:15:53,322 - telegram_bot - INFO - Starting bot...
+2026-05-25 00:15:53,322 - telegram_bot - INFO - Background queue worker started.
+2026-05-25 00:15:53,325 - database.db - INFO - Database initialized successfully.
+2026-05-25 00:15:53,337 - telegram_bot - INFO - Synced Facebook Page from .env to database.
+2026-05-25 00:15:53,693 - telegram_bot - INFO - Bot is polling...
+2026-05-25 00:15:55,183 - aiogram.dispatcher - INFO - Start polling
+2026-05-25 00:15:55,573 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:16:12,796 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:16:12,797 - aiogram.event - INFO - Update id=446183405 is handled. Duration 1298 ms by bot id=8863360074
+2026-05-25 00:16:12,797 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:16:13,358 - telegram_bot - INFO - Starting download for https://www.instagram.com/reel/DYFSeCwI4bb/?igsh=ajFjcjNybXloeGwy
+2026-05-25 00:16:31,922 - telegram_bot - INFO - Download complete: downloads\Video by nitroaryan_DYFSeCwI4bb.mp4
+2026-05-25 00:16:35,015 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:16:51,486 - telegram_bot - INFO - Uploading downloads\Video by nitroaryan_DYFSeCwI4bb.mp4 to Facebook Page 645069925352940...
+2026-05-25 00:17:06,803 - telegram_bot - INFO - Successfully uploaded to Facebook: 1541868324230965
+2026-05-25 00:17:15,094 - telegram_bot - INFO - IG media container created: 17912388903269445
+2026-05-25 00:18:11,455 - telegram_bot - ERROR - Failed to publish to Instagram: {'error': {'message': 'Media ID is not available', 'type': 'OAuthException', 'code': 9007, 'error_subcode': 2207027, 'is_transient': False, 'error_user_title': 'Cannot publish', 'error_user_msg': 'The media is not ready to be published. Please wait a moment.', 'fbtrace_id': 'AB6hTm9HQuyZSXFodnfjQAE'}}
+2026-05-25 00:18:11,941 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:20:02,493 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-25 00:20:02,494 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-25 00:20:02,494 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-25 00:20:02,746 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:20:10,475 - telegram_bot - INFO - Starting bot...
+2026-05-25 00:20:10,475 - telegram_bot - INFO - Background queue worker started.
+2026-05-25 00:20:10,478 - database.db - INFO - Database initialized successfully.
+2026-05-25 00:20:10,487 - telegram_bot - INFO - Synced Facebook Page from .env to database.
+2026-05-25 00:20:10,844 - telegram_bot - INFO - Bot is polling...
+2026-05-25 00:20:12,340 - aiogram.dispatcher - INFO - Start polling
+2026-05-25 00:20:12,733 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:20:26,549 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:20:26,550 - aiogram.event - INFO - Update id=446183406 is handled. Duration 1987 ms by bot id=8863360074
+2026-05-25 00:20:26,550 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:20:27,011 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:20:27,012 - telegram_bot - INFO - Resolving TikTok shortlink: https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:20:29,457 - telegram_bot - INFO - Resolved to: https://www.tiktok.com/@feroz_x_ab/video/7642706523424115988?_r=1&_t=ZS-96bqQYxSMdw
+2026-05-25 00:20:37,634 - telegram_bot - INFO - Download complete: downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4
+2026-05-25 00:20:39,831 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:20:44,122 - telegram_bot - INFO - Uploading downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4 to Facebook Page 645069925352940...
+2026-05-25 00:20:52,961 - telegram_bot - INFO - Successfully uploaded to Facebook: 1511311870344682
+2026-05-25 00:21:04,567 - telegram_bot - INFO - IG media container created: 17912389215269445
+2026-05-25 00:23:17,613 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:24:41,865 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-25 00:24:41,868 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-25 00:24:41,869 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-25 00:24:42,122 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:24:49,243 - telegram_bot - INFO - Starting bot...
+2026-05-25 00:24:49,243 - telegram_bot - INFO - Background queue worker started.
+2026-05-25 00:24:49,246 - database.db - INFO - Database initialized successfully.
+2026-05-25 00:24:49,256 - telegram_bot - INFO - Synced Facebook Page from .env to database.
+2026-05-25 00:24:49,606 - telegram_bot - INFO - Bot is polling...
+2026-05-25 00:24:51,098 - aiogram.dispatcher - INFO - Start polling
+2026-05-25 00:24:51,533 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:24:56,412 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:24:56,412 - aiogram.event - INFO - Update id=446183407 is handled. Duration 1258 ms by bot id=8863360074
+2026-05-25 00:24:56,412 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:24:56,941 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:24:56,941 - telegram_bot - INFO - Resolving TikTok shortlink: https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:24:59,278 - telegram_bot - INFO - Resolved to: https://www.tiktok.com/@feroz_x_ab/video/7642706523424115988?_r=1&_t=ZS-96bqQYxSMdw
+2026-05-25 00:25:08,688 - telegram_bot - INFO - Download complete: downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4
+2026-05-25 00:25:11,184 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:25:15,426 - telegram_bot - INFO - Uploading downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4 to Facebook Page 645069925352940...
+2026-05-25 00:25:35,138 - telegram_bot - INFO - Successfully uploaded to Facebook: 755337807606135
+2026-05-25 00:25:56,981 - telegram_bot - ERROR - Failed to upload to catbox: Cannot connect to host catbox.moe:443 ssl:default [The semaphore timeout period has expired]
+2026-05-25 00:25:57,447 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:35:05,450 - aiogram.event - INFO - Update id=446183408 is not handled. Duration 4 ms by bot id=8863360074
+2026-05-25 00:35:23,819 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-25 00:35:23,822 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-25 00:35:23,823 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-25 00:35:24,088 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:35:30,121 - telegram_bot - INFO - Starting bot...
+2026-05-25 00:35:30,121 - telegram_bot - INFO - Background queue worker started.
+2026-05-25 00:35:30,123 - database.db - INFO - Database initialized successfully.
+2026-05-25 00:35:30,133 - telegram_bot - INFO - Synced Facebook Page from .env to database.
+2026-05-25 00:35:30,491 - telegram_bot - INFO - Bot is polling...
+2026-05-25 00:35:33,491 - aiogram.dispatcher - INFO - Start polling
+2026-05-25 00:35:33,871 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:35:38,620 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:35:38,620 - aiogram.event - INFO - Update id=446183409 is handled. Duration 1214 ms by bot id=8863360074
+2026-05-25 00:35:38,620 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:35:45,251 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:35:46,112 - telegram_bot - ERROR - Failed to send video preview to Telegram: name 'caption' is not defined
+2026-05-25 00:35:46,597 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:36:03,466 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:36:03,467 - aiogram.event - INFO - Update id=446183410 is handled. Duration 428 ms by bot id=8863360074
+2026-05-25 00:36:03,467 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:36:03,933 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:36:03,933 - telegram_bot - INFO - Resolving TikTok shortlink: https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:36:05,810 - telegram_bot - INFO - Resolved to: https://www.tiktok.com/@feroz_x_ab/video/7642706523424115988?_r=1&_t=ZS-96bqQYxSMdw
+2026-05-25 00:36:11,224 - telegram_bot - INFO - Download complete: downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4
+2026-05-25 00:36:13,072 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:36:14,474 - telegram_bot - ERROR - Failed to send video preview to Telegram: name 'caption' is not defined
+2026-05-25 00:36:14,954 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:37:17,824 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-25 00:37:17,825 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-25 00:37:17,825 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-25 00:37:18,088 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:37:34,941 - telegram_bot - INFO - Starting bot...
+2026-05-25 00:37:34,941 - telegram_bot - INFO - Background queue worker started.
+2026-05-25 00:37:34,945 - database.db - INFO - Database initialized successfully.
+2026-05-25 00:37:34,954 - telegram_bot - INFO - Synced Facebook Page from .env to database.
+2026-05-25 00:37:35,340 - telegram_bot - INFO - Bot is polling...
+2026-05-25 00:37:37,073 - aiogram.dispatcher - INFO - Start polling
+2026-05-25 00:37:37,461 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:37:49,489 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:37:49,489 - aiogram.event - INFO - Update id=446183411 is handled. Duration 1251 ms by bot id=8863360074
+2026-05-25 00:37:49,490 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:37:49,992 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:37:49,993 - telegram_bot - INFO - Resolving TikTok shortlink: https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:37:51,876 - telegram_bot - INFO - Resolved to: https://www.tiktok.com/@feroz_x_ab/video/7642706523424115988?_r=1&_t=ZS-96bqQYxSMdw
+2026-05-25 00:37:56,847 - telegram_bot - INFO - Download complete: downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4
+2026-05-25 00:37:59,751 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:38:04,967 - telegram_bot - INFO - Uploading downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4 to Facebook Page 645069925352940...
+2026-05-25 00:38:15,334 - telegram_bot - INFO - Successfully uploaded to Facebook: 1636357584258565
+2026-05-25 00:38:37,148 - telegram_bot - ERROR - Failed to upload to catbox: Cannot connect to host catbox.moe:443 ssl:default [The semaphore timeout period has expired]
+2026-05-25 00:38:37,583 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:39:10,049 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:39:10,050 - aiogram.event - INFO - Update id=446183412 is handled. Duration 553 ms by bot id=8863360074
+2026-05-25 00:39:10,050 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:39:13,649 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:39:21,326 - telegram_bot - INFO - Uploading downloads/photo_171.jpg (photo) to Facebook Page 645069925352940...
+2026-05-25 00:39:28,895 - telegram_bot - INFO - Successfully uploaded photo to Facebook: 122185874018842723
+2026-05-25 00:39:50,681 - telegram_bot - ERROR - Failed to upload to catbox: Cannot connect to host catbox.moe:443 ssl:default [The semaphore timeout period has expired]
+2026-05-25 00:39:51,261 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:42:37,017 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:42:37,018 - aiogram.event - INFO - Update id=446183413 is handled. Duration 1021 ms by bot id=8863360074
+2026-05-25 00:42:37,018 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:42:37,520 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:42:37,521 - telegram_bot - INFO - Resolving TikTok shortlink: https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:42:39,412 - telegram_bot - INFO - Resolved to: https://www.tiktok.com/@feroz_x_ab/video/7642706523424115988?_r=1&_t=ZS-96bqQYxSMdw
+2026-05-25 00:42:44,046 - telegram_bot - INFO - Download complete: downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4
+2026-05-25 00:42:46,003 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-25 00:42:46,004 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-25 00:42:46,004 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-25 00:42:46,230 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:42:46,264 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:42:46,265 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:43:06,381 - telegram_bot - INFO - Starting bot...
+2026-05-25 00:43:06,382 - telegram_bot - INFO - Background queue worker started.
+2026-05-25 00:43:06,384 - database.db - INFO - Database initialized successfully.
+2026-05-25 00:43:06,395 - telegram_bot - INFO - Synced Facebook Page from .env to database.
+2026-05-25 00:43:06,739 - telegram_bot - INFO - Bot is polling...
+2026-05-25 00:43:07,921 - aiogram.dispatcher - INFO - Start polling
+2026-05-25 00:43:08,306 - aiogram.dispatcher - INFO - Run polling for bot @ghakeg57_bot id=8863360074 - 'Instatest'
+2026-05-25 00:43:12,466 - telegram_bot - INFO - Task added to queue. Current queue size: 1
+2026-05-25 00:43:12,466 - aiogram.event - INFO - Update id=446183414 is handled. Duration 1249 ms by bot id=8863360074
+2026-05-25 00:43:12,466 - telegram_bot - INFO - Processing task from queue...
+2026-05-25 00:43:12,925 - telegram_bot - INFO - Starting download for https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:43:12,925 - telegram_bot - INFO - Resolving TikTok shortlink: https://vt.tiktok.com/ZSx5v3298/
+2026-05-25 00:43:14,803 - telegram_bot - INFO - Resolved to: https://www.tiktok.com/@feroz_x_ab/video/7642706523424115988?_r=1&_t=ZS-96bqQYxSMdw
+2026-05-25 00:43:19,153 - telegram_bot - INFO - Download complete: downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4
+2026-05-25 00:43:21,422 - httpx - INFO - HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+2026-05-25 00:43:25,368 - telegram_bot - INFO - Uploading downloads\｜ Aap Ali Khan ko janty hai ｜ ｜｜•Ma Ali Khan hou💸🌚｜｜•~_7642706523424115988.mp4 to Facebook Page 645069925352940...
+2026-05-25 00:43:37,454 - telegram_bot - INFO - Successfully uploaded to Facebook: 1314024317463725
+2026-05-25 00:43:45,747 - telegram_bot - INFO - IG media container created: 17912391096269445
+2026-05-25 00:45:58,822 - telegram_bot - INFO - Task completed. Remaining in queue: 0
+2026-05-25 00:48:34,286 - aiogram.dispatcher - INFO - Polling stopped
+2026-05-25 00:48:34,287 - aiogram.dispatcher - ERROR - Failed to fetch updates - TelegramNetworkError: HTTP Client says - ServerDisconnectedError: Server disconnected
+2026-05-25 00:48:34,287 - aiogram.dispatcher - WARNING - Sleep for 1.000000 seconds and try again... (tryings = 0, bot id = 8863360074)
+2026-05-25 00:48:34,545 - aiogram.dispatcher - INFO - Polling stopped for bot @ghakeg57_bot id=8863360074 - 'Instatest'
